@@ -1,0 +1,31 @@
+<mvc:View
+    controllerName="com.demo.routingexercise.controller.Details"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <Page
+        id="detailsPage"
+        title="Details Page">
+
+        <content>
+
+            <VBox
+                justifyContent="Center"
+                alignItems="Center"
+                class="sapUiMediumMargin">
+
+                <Title
+                    text="{dataModel>/user/text}" />
+
+                <Button
+                    text="Home Page"
+                    press="onHomePress"
+                    class="sapUiSmallMarginTop" />
+
+            </VBox>
+
+        </content>
+
+    </Page>
+
+</mvc:View>

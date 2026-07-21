@@ -1,0 +1,110 @@
+{
+  "_version": "1.86.0",
+  "sap.app": {
+    "id": "com.demo.routingexercise",
+    "type": "application",
+    "i18n": "i18n/i18n.properties",
+    "applicationVersion": {
+      "version": "0.0.1"
+    },
+    "title": "{{appTitle}}",
+    "description": "{{appDescription}}",
+    "resources": "resources.json",
+    "sourceTemplate": {
+      "id": "@sap/generator-fiori:basic",
+      "version": "1.29.0"
+    }
+  },
+
+  "sap.ui": {
+    "technology": "UI5",
+    "deviceTypes": {
+      "desktop": true,
+      "tablet": true,
+      "phone": true
+    }
+  },
+
+  "sap.ui5": {
+    "flexEnabled": false,
+
+    "dependencies": {
+      "minUI5Version": "1.150.0",
+      "libs": {
+        "sap.m": {},
+        "sap.ui.core": {}
+      }
+    },
+
+    "contentDensities": {
+      "compact": true,
+      "cozy": true
+    },
+
+    "models": {
+      "i18n": {
+        "type": "sap.ui.model.resource.ResourceModel",
+        "settings": {
+          "bundleName": "com.demo.routingexercise.i18n.i18n"
+        }
+      },
+
+      "dataModel": {
+        "type": "sap.ui.model.json.JSONModel",
+        "uri": "model/data.json"
+      }
+    },
+
+    "resources": {
+      "css": [
+        {
+          "uri": "css/style.css"
+        }
+      ]
+    },
+
+    "rootView": {
+      "viewName": "com.demo.routingexercise.view.App",
+      "type": "XML",
+      "id": "App",
+      "async": true
+    },
+
+    "routing": {
+      "config": {
+        "routerClass": "sap.m.routing.Router",
+        "viewType": "XML",
+        "viewPath": "com.demo.routingexercise.view",
+        "controlId": "app",
+        "controlAggregation": "pages",
+        "async": true,
+        "transition": "slide"
+      },
+
+      "routes": [
+        {
+          "name": "home",
+          "pattern": "",
+          "target": "Home"
+        },
+        {
+          "name": "details",
+          "pattern": "details",
+          "target": "Details"
+        }
+      ],
+
+      "targets": {
+        "Home": {
+          "viewName": "Home",
+          "viewId": "Home"
+        },
+
+        "Details": {
+          "viewName": "Details",
+          "viewId": "Details"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+<mvc:View
+    controllerName="com.demo.routingexercise.controller.Home"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <Page
+        id="homePage"
+        title="Home Page">
+
+        <content>
+
+            <VBox
+                justifyContent="Center"
+                alignItems="Center"
+                class="sapUiMediumMargin">
+
+                <Input
+                    id="inputText"
+                    width="300px"
+                    placeholder="Enter text"
+                    value="{dataModel>/user/text}" />
+
+                <Button
+                    text="Details Page"
+                    press="onDetailsPress"
+                    class="sapUiSmallMarginTop" />
+
+            </VBox>
+
+        </content>
+
+    </Page>
+
+</mvc:View>
